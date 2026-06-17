@@ -14,15 +14,14 @@ This wiki is focused on production adoption: architecture clarity, operational p
 - [Architecture](https://github.com/pt-main/Lc/wiki/Architecture)
 
 ### Engine tracks
-- [String Engine](String-Engine.md)
-- [Byte Engine](Byte-Engine.md)
+- [String Engine](https://github.com/pt-main/Lc/wiki/String-Engine)
+- [Byte Engine](https://github.com/pt-main/Lc/wiki/Byte-Engine)
 
 ### Runtime engineering
-- [Command Authoring](Command-Authoring.md)
-- [Operations and Observability](Operations-and-Observability.md)
-- [Extending Lc](Extending-Lc.md)
+- [Command Authoring](https://github.com/pt-main/Lc/wiki/Command-Authoring)
+- [Operations and Observability](https://github.com/pt-main/Lc/wiki/Operations-and-Observability)
+- [Extending Lc](https://github.com/pt-main/Lc/wiki/Extending)
 
 ## Project references
 - Repository: `github.com/pt-main/lc`
 - Maintainer: `github.com/pt-main`
-- Package version constant: `1.0.0`
