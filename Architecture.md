@@ -1,4 +1,3 @@
-# Architecture
 Lc is built as a layered runtime system with strict boundaries between parsing, dispatch, execution state, and output generation.
 
 ## Layer model
