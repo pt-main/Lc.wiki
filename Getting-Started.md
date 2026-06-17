@@ -1,4 +1,3 @@
-# Getting Started
 This guide is aimed at integrating Lc into real systems quickly and safely.
 
 ## Requirements
