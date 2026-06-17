@@ -1,4 +1,3 @@
-# Lc Wiki
 Welcome to the official documentation hub for **Lc**.
 
 Lc is an language toolkit for Go, designed for:
