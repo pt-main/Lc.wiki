@@ -1,4 +1,3 @@
-# Command Authoring
 This page describes production-grade handler design for both String and Byte engines.
 
 ## Handler signatures
