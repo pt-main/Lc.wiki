@@ -10,8 +10,8 @@ This wiki is focused on production adoption: architecture clarity, operational p
 
 ## Documentation map
 ### Start here
-- [Getting Started](Getting-Started.md)
-- [Architecture](Architecture.md)
+- [Getting Started](https://github.com/pt-main/Lc/wiki/Getting-started)
+- [Architecture](https://github.com/pt-main/Lc/wiki/Architecture)
 
 ### Engine tracks
 - [String Engine](String-Engine.md)
