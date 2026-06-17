@@ -1,4 +1,3 @@
-# Byte Engine
 Byte Engine is the binary backend in Lc for opcode-style runtime execution.
 
 It is suitable for:
