@@ -1,4 +1,3 @@
-# Extending Lc
 Lc is modular by design.  
 You can extend parser strategy, event orchestration, command semantics, and operational instrumentation independently.
 
